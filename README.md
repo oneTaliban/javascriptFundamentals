@@ -1,5 +1,7 @@
 # MY JAVASCRIPT LEARNING PROGRESS AND PROJECTS COMPLETED
 
+![alt ](images/oneTaliban.png)
+
 *This repository contains oneTaliban pure javascript learning progress, with various projects tailored on different aspects for enhanced javascript mastering*
 
 **Difference between you  and your coding mentor is just time. With dedicated practise and desire to know yields success. Trust your self and add more effort to standout. This actually adds more power to my coding journey**
@@ -25,22 +27,22 @@
 
 ### Projects SnapShots
 #### Digital Clock
-![alt text](images/digitalClock.png)
+![alt digitalClock](images/digitalClock.png)
 
 #### StopWatch
-![alt text](images/stopwatch.png)
+![alt stopwatch](images/stopwatch.png)
 
 #### Counter Program
-![alt text](images/counter.png)
+![alt counter](images/counter.png)
 
 #### Temperature converter Program
-![alt text](images/temperatureConverter.png)
+![alt temperatureConverter](images/temperatureConverter.png)
 
 #### Dice Roller Program
-![alt text](images/diceRoller.png)
+![alt diceRoller](images/diceRoller.png)
 
 #### Password Generator
-![alt text](images/passwordGenerator.png)
+![alt passwordGenerator](images/passwordGenerator.png)
 
 ## Projects
 
