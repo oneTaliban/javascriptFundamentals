@@ -1,0 +1,41 @@
+body{
+    background-color: hsl(271, 39%, 36%);
+    
+}
+
+label{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    font-family: monospace;
+    font-size:8em;
+    /* border: 2px solid; */
+    border-radius: 10px;
+    background-color: chartreuse;
+    color: chocolate;
+}
+
+.container{
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+    text-align: center;
+}
+
+button{
+    font-family: arial;
+    font-size: 2em;
+    border: 2px solid;
+    background-color: hsl(327, 93%, 56%);
+    color: aqua;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 50px;
+    transition:background-color 0.5s;
+    
+}
+
+button:hover{
+    background-color: hsl(327, 72%, 29%);
+}
+

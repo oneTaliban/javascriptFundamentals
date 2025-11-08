@@ -1,0 +1,52 @@
+body{
+    background-color: hsl(180, 23%, 22%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+#myh1{
+    font-size: 4rem;
+    font-family: sans-serif;
+    color: hsla(238, 97%, 14%, 0.986);
+}
+
+#container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 4px solid palegoldenrod;
+    border-radius: 50px;
+    padding: 40px;
+}
+
+#display{
+    font-size: 5rem;
+    font-family: monospace;
+    font-weight: bold;
+    color: rgb(71, 247, 55);
+    text-shadow: 2px 2px 4px hsl(300, 68%, 44%);
+}
+
+#controls button{
+    font-size: 1.5rem;
+    padding: 10px;
+    margin: 5px;
+    min-width: 125px;
+    border: none;
+    border-radius: 10px;
+    background-color: brown;
+    color: aquamarine;
+    font-family: monospace;
+    cursor: pointer;
+    transition: background-color 1s ease;
+}
+
+#StartBtn:hover{
+    background-color: rgb(235, 14, 14);
+}#StopBtn:hover{
+    background-color: rgb(13, 97, 165);
+}#ResetBtn:hover{
+    background-color: hsl(108, 90%, 24%);
+}
